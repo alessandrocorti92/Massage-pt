@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alessandro Corti | Elite PT & Massage</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff', 100: '#e0f2fe', 200: '#bae6fd', 300: '#7dd3fc',
+                            400: '#38bdf8', 500: '#0ea5e9', 600: '#0284c7', 700: '#0369a1',
+                            800: '#075985', 900: '#0c4a6e',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer base {
+            body { @apply font-sans text-slate-900 bg-white; }
+            h1, h2, h3, h4, h5, h6 { @apply font-display font-semibold tracking-tight; }
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-2">
+                    <div class="bg-brand-600 p-1.5 rounded-lg text-white font-bold">AC</div>
+                    <span class="text-xl font-display font-bold text-slate-900">Alessandro Corti</span>
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#services" class="text-sm font-medium text-slate-600 hover:text-brand-600">Services</a>
+                    <a href="#about" class="text-sm font-medium text-slate-600 hover:text-brand-600">About</a>
+                    <a href="#pricing" class="text-sm font-medium text-slate-600 hover:text-brand-600">Pricing</a>
+                    <a href="#contact" class="bg-brand-600 text-white px-5 py-2 rounded-full text-sm font-medium hover:bg-brand-700">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-12 items-center">
+                <div>
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-brand-50 text-brand-700 text-sm font-semibold mb-6">Personal Training & Massage Therapy</span>
+                    <h1 class="text-5xl lg:text-7xl font-display font-bold text-slate-900 leading-[1.1] mb-6">Alessandro Corti: <span class="text-brand-600">Transform Your Body.</span></h1>
+                    <p class="text-lg text-slate-600 mb-10 max-w-xl leading-relaxed">Professional personal training tailored to your goals combined with therapeutic massage to accelerate recovery and enhance well-being.</p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="inline-flex items-center justify-center px-8 py-4 bg-brand-600 text-white rounded-xl font-semibold text-lg hover:bg-brand-700 shadow-lg shadow-brand-200">Start Your Journey</a>
+                        <a href="#services" class="inline-flex items-center justify-center px-8 py-4 bg-white text-slate-900 border border-slate-200 rounded-xl font-semibold text-lg hover:bg-slate-50">Explore Services</a>
+                    </div>
+                </div>
+                <div class="mt-16 lg:mt-0 relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+                        <img src="input_file_2.png" alt="Alessandro Corti" class="w-full h-[600px] object-cover object-top">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/40 to-transparent"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute top-0 right-0 -z-10 w-1/2 h-full bg-brand-50/50 skew-x-12 translate-x-1/3"></div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-4xl font-display font-bold text-slate-900 mb-4">Professional Services</h2>
+                <p class="text-slate-600 text-lg">Comprehensive health and fitness solutions designed to help you reach your peak physical condition.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- PT -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 hover:shadow-md transition-all">
+                    <h3 class="text-2xl font-display font-bold text-slate-900 mb-4">Personal Training</h3>
+                    <p class="text-slate-600 mb-8 leading-relaxed">1-on-1 sessions focused on strength, weight loss, or athletic performance. Customized plans for your body type.</p>
+                    <ul class="space-y-3 text-sm font-medium text-slate-700">
+                        <li>• Custom Workout Plans</li>
+                        <li>• Nutritional Guidance</li>
+                        <li>• Progress Tracking</li>
+                        <li>• Form Correction</li>
+                    </ul>
+                </div>
+                <!-- Massage -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 hover:shadow-md transition-all">
+                    <h3 class="text-2xl font-display font-bold text-slate-900 mb-4">Sports Massage</h3>
+                    <p class="text-slate-600 mb-8 leading-relaxed">Deep tissue therapy designed to release muscle tension, improve flexibility, and speed up recovery.</p>
+                    <ul class="space-y-3 text-sm font-medium text-slate-700">
+                        <li>• Deep Tissue Therapy</li>
+                        <li>• Trigger Point Release</li>
+                        <li>• Injury Prevention</li>
+                        <li>• Post-Event Recovery</li>
+                    </ul>
+                </div>
+                <!-- Holistic -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 hover:shadow-md transition-all">
+                    <h3 class="text-2xl font-display font-bold text-slate-900 mb-4">Holistic Wellness</h3>
+                    <p class="text-slate-600 mb-8 leading-relaxed">A comprehensive approach combining physical activity with recovery and lifestyle coaching.</p>
+                    <ul class="space-y-3 text-sm font-medium text-slate-700">
+                        <li>• Stress Management</li>
+                        <li>• Mobility Sessions</li>
+                        <li>• Lifestyle Audits</li>
+                        <li>• Mind-Body Balance</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+                <div class="relative mb-16 lg:mb-0">
+                    <div class="relative z-10 rounded-3xl overflow-hidden shadow-2xl">
+                        <img src="input_file_0.png" alt="Alessandro Corti Profile" class="w-full aspect-[4/5] object-cover">
+                    </div>
+                    <div class="absolute -top-10 -right-10 w-64 h-64 bg-brand-100 rounded-full -z-10 blur-3xl opacity-60"></div>
+                    <div class="absolute -bottom-10 -left-10 w-64 h-64 bg-brand-200 rounded-full -z-10 blur-3xl opacity-40"></div>
+                </div>
+                <div>
+                    <h2 class="text-4xl font-display font-bold text-slate-900 mb-6">Meet Alessandro Corti</h2>
+                    <p class="text-lg text-slate-600 mb-6 leading-relaxed">I am Alessandro Corti, a dedicated Personal Trainer and Massage Therapist with over 8 years of experience in the fitness and wellness industry. I've helped hundreds of clients achieve their body goals while maintaining optimal physical health through therapeutic massage.</p>
+                    <div class="grid grid-cols-2 gap-6 mb-10">
+                        <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100">
+                            <p class="text-3xl font-display font-bold text-brand-600 mb-1">8+</p>
+                            <p class="text-sm font-medium text-slate-500 uppercase tracking-wider">Years Experience</p>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100">
+                            <p class="text-3xl font-display font-bold text-brand-600 mb-1">500+</p>
+                            <p class="text-sm font-medium text-slate-500 uppercase tracking-wider">Happy Clients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-4xl font-display font-bold text-slate-900 mb-4">Training Gallery</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="relative rounded-3xl overflow-hidden shadow-lg h-[400px]">
+                    <img src="input_file_2.png" class="w-full h-full object-cover">
+                </div>
+                <div class="relative rounded-3xl overflow-hidden shadow-lg h-[400px]">
+                    <img src="input_file_1.png" class="w-full h-full object-cover">
+                </div>
+                <div class="relative rounded-3xl overflow-hidden shadow-lg h-[400px]">
+                    <img src="input_file_0.png" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-4xl font-display font-bold mb-4">Investment in Yourself</h2>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Single -->
+                <div class="p-8 rounded-3xl border bg-slate-800 border-slate-700">
+                    <h3 class="text-xl font-display font-bold mb-2">Single Session</h3>
+                    <div class="flex items-baseline gap-1 mb-4">
+                        <span class="text-4xl font-display font-bold">£60</span>
+                    </div>
+                    <p class="text-sm opacity-80 mb-8">Perfect for a quick reset or trial session.</p>
+                    <ul class="space-y-4 mb-10 text-sm font-medium">
+                        <li>✓ 60 Min PT or Massage</li>
+                        <li>✓ Initial Assessment</li>
+                        <li>✓ Post-session Advice</li>
+                    </ul>
+                </div>
+                <!-- Pro -->
+                <div class="p-8 rounded-3xl border bg-brand-600 border-brand-500 scale-105 shadow-2xl relative">
+                    <div class="absolute top-0 right-0 bg-white text-brand-600 text-[10px] font-bold uppercase px-3 py-1 rounded-bl-lg">Best Value</div>
+                    <h3 class="text-xl font-display font-bold mb-2">Transformation Pro</h3>
+                    <div class="flex items-baseline gap-1 mb-4">
+                        <span class="text-4xl font-display font-bold">£450</span>
+                    </div>
+                    <p class="text-sm opacity-80 mb-8">Our most popular package for real results.</p>
+                    <ul class="space-y-4 mb-10 text-sm font-medium">
+                        <li>✓ 10 Sessions (PT or Massage)</li>
+                        <li>✓ Custom Nutrition Plan</li>
+                        <li>✓ 24/7 Support</li>
+                        <li>✓ Monthly Progress Review</li>
+                    </ul>
+                </div>
+                <!-- Monthly -->
+                <div class="p-8 rounded-3xl border bg-slate-800 border-slate-700">
+                    <h3 class="text-xl font-display font-bold mb-2">Wellness Monthly</h3>
+                    <div class="flex items-baseline gap-1 mb-4">
+                        <span class="text-4xl font-display font-bold">£180</span>
+                    </div>
+                    <p class="text-sm opacity-80 mb-8">Maintenance for long-term health.</p>
+                    <ul class="space-y-4 mb-10 text-sm font-medium">
+                        <li>✓ 4 Sessions Per Month</li>
+                        <li>✓ Mobility Program</li>
+                        <li>✓ Recovery Coaching</li>
+                    </ul>
+                </div>
+                <!-- Annual -->
+                <div class="p-8 rounded-3xl border bg-slate-800 border-slate-700">
+                    <h3 class="text-xl font-display font-bold mb-2">Annual Package Plus</h3>
+                    <div class="flex items-baseline gap-1 mb-4">
+                        <span class="text-4xl font-display font-bold">£5,000</span>
+                    </div>
+                    <p class="text-sm opacity-80 mb-8">Comprehensive annual plan for two people training together.</p>
+                    <ul class="space-y-4 mb-10 text-sm font-medium">
+                        <li>✓ Joint Training Sessions</li>
+                        <li>✓ Full Year Access</li>
+                        <li>✓ Duo Recovery Massage</li>
+                        <li>✓ Personalized Duo Nutrition</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-brand-600 rounded-[3rem] p-8 md:p-16 lg:p-20 relative overflow-hidden">
+                <div class="relative z-10 lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+                    <div>
+                        <h2 class="text-4xl md:text-5xl font-display font-bold text-white mb-6">Ready to start your transformation?</h2>
+                        <div class="space-y-6 text-white">
+                            <div>
+                                <p class="text-xs text-brand-200 font-medium uppercase tracking-wider">Call or WhatsApp</p>
+                                <p class="text-lg font-bold">+44 7700 900000</p>
+                            </div>
+                            <div>
+                                <p class="text-xs text-brand-200 font-medium uppercase tracking-wider">Email Us</p>
+                                <p class="text-lg font-bold">hello@alessandrocorti.com</p>
+                            </div>
+                            <div>
+                                <p class="text-xs text-brand-200 font-medium uppercase tracking-wider">Location</p>
+                                <p class="text-lg font-bold">Central London & Home Visits</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-50 pt-10 pb-10 border-t border-slate-200 text-center">
+        <p class="text-slate-400 text-sm">© 2026 Alessandro Corti Wellness. All rights reserved.</p>
+    </footer>
+</body>
+</html>
